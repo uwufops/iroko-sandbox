@@ -1,0 +1,6 @@
+build/iroko-linux-x64 filter=lfs diff=lfs merge=lfs -text
+build/iroko-windows-arm64.exe filter=lfs diff=lfs merge=lfs -text
+build/iroko-windows-x64.exe filter=lfs diff=lfs merge=lfs -text
+build/iroko-darwin-arm64 filter=lfs diff=lfs merge=lfs -text
+build/iroko-darwin-x64 filter=lfs diff=lfs merge=lfs -text
+build/iroko-linux-arm64 filter=lfs diff=lfs merge=lfs -text
